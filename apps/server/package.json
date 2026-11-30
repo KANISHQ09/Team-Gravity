@@ -15,15 +15,15 @@
   "dependencies": {
     "@fastify/cookie": "^11.1.5",
     "@fastify/cors": "^11.4.3",
-    "@fastify/jwt": "^10.2.7",
-    "@fastify/rate-limit": "^11.2.2",
+    "@fastify/jwt": "^10.2.9",
+    "@fastify/rate-limit": "^11.3.0",
     "@gravity/catalog": "workspace:*",
     "@gravity/engine": "workspace:*",
     "@gravity/shared": "workspace:*",
     "@socket.io/redis-adapter": "^8.3.0",
     "drizzle-orm": "^0.45.4",
     "fastify": "^5.12.8",
-    "ioredis": "^6.0.0",
+    "ioredis": "^6.1.0",
     "postgres": "^4.1.1",
     "socket.io": "^4.8.4",
     "zod": "^4.6.7"
